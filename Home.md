@@ -22,3 +22,6 @@ Example: [here](https://github.com/Pramodgopinathan/DATA_MINING-data_reduction/b
 Outcome: 1035 row size is downsize to 23 row using aggregation
 
 ### Data compression
+We have two method which would help for data compression
+* Lossless Method: When we want to do text or program
+* Lossy Method: when we want to do image, video and audio
