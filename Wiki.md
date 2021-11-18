@@ -11,4 +11,4 @@ There are many strategies which could be used for reduce data.
 * Numerosity reduction
 * Discretization and concept hierarchy generation
 
-### Data cube aggregation
+### Data Cube Aggregation
