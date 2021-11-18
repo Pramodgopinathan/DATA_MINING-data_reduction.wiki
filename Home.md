@@ -28,4 +28,6 @@ We have two method which would help for data compression:
 * Lossy Method: Mainly MP3 audio, MPEG video, and JPEG image formats make use of the technique of lossy data technique. Some very crucial techniques of lossy data compression are: DWT (Discrete Wavelet Transform), DCT (Discrete Cosine Transform), Transform Coding.
 
 ### Dimensionality Reduction
-Reducing the dimension of the feature space is called dimensionality reduction.
+Reducing the dimension of the feature space is called dimensionality reduction. We have several technique like:
+* Feature Elimination: Where we eliminate non-performance features like student name which dont any link to feature performance. We simply eliminate this features. We have to do EDA to understand if feature is to eliminate or not. 
+* Feature Selection: 
