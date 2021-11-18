@@ -14,7 +14,11 @@ There are many strategies which could be used for reduce data.
 ### Data Cube Aggregation
 Consider you have the data of some company where sales per quarter for the year 2010 to the year 2021. In case you want to get the annual sale per year then you just have to aggregate the sales per quarter for each year. In this way, aggregation provides you with the required data which is much smaller in size and thereby we achieve data reduction even without losing any data.
 
-<div>
-  <h1>Your Code Embed</h1>
-  <script src="https://github.com/Pramodgopinathan/DATA_MINING-data_reduction/blob/main/Data_Cube_Aggregation.ipynb"></script>
-</div>
+Limitation: 
+The data that is pulled into data cubes has already been summarized. Detail can be found in the source system, but users can’t drill into it from the cube. 
+
+Example: [here](https://github.com/Pramodgopinathan/DATA_MINING-data_reduction/blob/main/Data_Cube_Aggregation.ipynb)
+
+Outcome: 1035 row size is downsize to 23 row using aggregation
+
+### Data compression
