@@ -24,5 +24,5 @@ Outcome: 1035 row size is downsize to 23 row using aggregation
 ### Data compression
 Data Compression is a technique in which the size of data is reduced without loss of information.
 We have two method which would help for data compression
-* Lossless Method: When we want to do text or program
-* Lossy Method: when we want to do image, video and audio
+* Lossless Method: Mainly confidential information and sensitive documents make use of lossless data compression. File formats like BMP, GIF, RAW, ONG, etc., also use this technique. Some very crucial techniques of lossless data compression are: Arithmetic Coding, Huffman Coding, LZW (Lempel Ziv – Welch) ,RLE (Run Length Encoding)
+* Lossy Method: Mainly MP3 audio, MPEG video, and JPEG image formats make use of the technique of lossy data technique. Some very crucial techniques of lossy data compression are: DWT (Discrete Wavelet Transform), DCT (Discrete Cosine Transform), Transform Coding
